@@ -1,0 +1,19 @@
+{
+  "name": "rocketseat-atividade-1",
+  "version": "1.0.0",
+  "description": "API para gerenciamento de tarefas - Rocketseat",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "import": "node src/import-csv.js"
+  },
+  "keywords": ["api", "tasks", "crud"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^5.5.6"
+  }
+}
+
